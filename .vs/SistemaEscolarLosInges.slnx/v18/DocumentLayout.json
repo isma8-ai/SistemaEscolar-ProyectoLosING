@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22583305-C4E5-4DFA-BCFA-ADEF3D9A6E05}|SistemaEscolarLosInges\\SistemaEscolarLosInges.csproj|c:\\users\\ismae\\source\\repos\\sistemaescolarlosinges\\sistemaescolarlosinges\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22583305-C4E5-4DFA-BCFA-ADEF3D9A6E05}|SistemaEscolarLosInges\\SistemaEscolarLosInges.csproj|solutionrelative:sistemaescolarlosinges\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22583305-C4E5-4DFA-BCFA-ADEF3D9A6E05}|SistemaEscolarLosInges\\SistemaEscolarLosInges.csproj|C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\sistemaescolarlosinges\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22583305-C4E5-4DFA-BCFA-ADEF3D9A6E05}|SistemaEscolarLosInges\\SistemaEscolarLosInges.csproj|solutionrelative:sistemaescolarlosinges\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22583305-C4E5-4DFA-BCFA-ADEF3D9A6E05}|SistemaEscolarLosInges\\SistemaEscolarLosInges.csproj|C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\sistemaescolarlosinges\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22583305-C4E5-4DFA-BCFA-ADEF3D9A6E05}|SistemaEscolarLosInges\\SistemaEscolarLosInges.csproj|solutionrelative:sistemaescolarlosinges\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22583305-C4E5-4DFA-BCFA-ADEF3D9A6E05}|SistemaEscolarLosInges\\SistemaEscolarLosInges.csproj|C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\sistemaescolarlosinges\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22583305-C4E5-4DFA-BCFA-ADEF3D9A6E05}|SistemaEscolarLosInges\\SistemaEscolarLosInges.csproj|solutionrelative:sistemaescolarlosinges\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22583305-C4E5-4DFA-BCFA-ADEF3D9A6E05}|SistemaEscolarLosInges\\SistemaEscolarLosInges.csproj|C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\sistemaescolarlosinges\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22583305-C4E5-4DFA-BCFA-ADEF3D9A6E05}|SistemaEscolarLosInges\\SistemaEscolarLosInges.csproj|solutionrelative:sistemaescolarlosinges\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22583305-C4E5-4DFA-BCFA-ADEF3D9A6E05}|SistemaEscolarLosInges\\SistemaEscolarLosInges.csproj|C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\sistemaescolarlosinges\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22583305-C4E5-4DFA-BCFA-ADEF3D9A6E05}|SistemaEscolarLosInges\\SistemaEscolarLosInges.csproj|solutionrelative:sistemaescolarlosinges\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\SistemaEscolarLosInges\\Form1.cs",
+              "RelativeDocumentMoniker": "SistemaEscolarLosInges\\Form1.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\SistemaEscolarLosInges\\Form1.cs",
+              "RelativeToolTip": "SistemaEscolarLosInges\\Form1.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T22:35:49.297Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\SistemaEscolarLosInges\\Form2.cs",
+              "RelativeDocumentMoniker": "SistemaEscolarLosInges\\Form2.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\SistemaEscolarLosInges\\Form2.cs",
+              "RelativeToolTip": "SistemaEscolarLosInges\\Form2.cs",
+              "ViewState": "AgIAAHgBAAAAAAAAAAAgwJsBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T00:08:41.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\SistemaEscolarLosInges\\Form2.cs",
+              "RelativeDocumentMoniker": "SistemaEscolarLosInges\\Form2.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\SistemaEscolarLosInges\\Form2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemaEscolarLosInges\\Form2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T01:51:27.541Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form2.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\SistemaEscolarLosInges\\Form2.Designer.cs",
+              "RelativeDocumentMoniker": "SistemaEscolarLosInges\\Form2.Designer.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\SistemaEscolarLosInges\\Form2.Designer.cs",
+              "RelativeToolTip": "SistemaEscolarLosInges\\Form2.Designer.cs",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAcwC0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T01:41:43.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\SistemaEscolarLosInges\\Conexion.cs",
+              "RelativeDocumentMoniker": "SistemaEscolarLosInges\\Conexion.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\SistemaEscolarLosInges\\Conexion.cs",
+              "RelativeToolTip": "SistemaEscolarLosInges\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T22:34:10.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\SistemaEscolarLosInges\\Form1.cs",
+              "RelativeDocumentMoniker": "SistemaEscolarLosInges\\Form1.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\SistemaEscolarLosInges\\SistemaEscolarLosInges\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemaEscolarLosInges\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T22:28:45.444Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

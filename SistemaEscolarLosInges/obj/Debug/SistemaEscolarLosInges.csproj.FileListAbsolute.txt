@@ -1,0 +1,11 @@
+C:\Users\ismae\source\repos\SistemaEscolarLosInges\SistemaEscolarLosInges\obj\Debug\SistemaEscolarLosInges.csproj.AssemblyReference.cache
+C:\Users\ismae\source\repos\SistemaEscolarLosInges\SistemaEscolarLosInges\obj\Debug\SistemaEscolarLosInges.Form1.resources
+C:\Users\ismae\source\repos\SistemaEscolarLosInges\SistemaEscolarLosInges\obj\Debug\SistemaEscolarLosInges.Properties.Resources.resources
+C:\Users\ismae\source\repos\SistemaEscolarLosInges\SistemaEscolarLosInges\obj\Debug\SistemaEscolarLosInges.csproj.GenerateResource.cache
+C:\Users\ismae\source\repos\SistemaEscolarLosInges\SistemaEscolarLosInges\obj\Debug\SistemaEscolarLosInges.csproj.CoreCompileInputs.cache
+C:\Users\ismae\source\repos\SistemaEscolarLosInges\SistemaEscolarLosInges\bin\Debug\SistemaEscolarLosInges.exe.config
+C:\Users\ismae\source\repos\SistemaEscolarLosInges\SistemaEscolarLosInges\bin\Debug\SistemaEscolarLosInges.exe
+C:\Users\ismae\source\repos\SistemaEscolarLosInges\SistemaEscolarLosInges\bin\Debug\SistemaEscolarLosInges.pdb
+C:\Users\ismae\source\repos\SistemaEscolarLosInges\SistemaEscolarLosInges\obj\Debug\SistemaEscolarLosInges.exe
+C:\Users\ismae\source\repos\SistemaEscolarLosInges\SistemaEscolarLosInges\obj\Debug\SistemaEscolarLosInges.pdb
+C:\Users\ismae\source\repos\SistemaEscolarLosInges\SistemaEscolarLosInges\obj\Debug\SistemaEscolarLosInges.Form2.resources
